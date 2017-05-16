@@ -1,5 +1,6 @@
 # Install
-To install the component executes ```npm i --save @haztivity/hz-anim```
+## NPM
+```npm i --save @haztivity/hz-anim```
 # Usage
 1. Import @haztivity/hz-anim
 2. Add HzAnim to the page
