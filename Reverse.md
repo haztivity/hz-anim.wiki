@@ -1,4 +1,4 @@
-##Reverse
+# Reverse
 Velocity.js allows animating back to the previous values using `reverse`. Check the doc [here](http://velocityjs.org/#reverse)
 
 Simply set `reverse` in the `do` option
