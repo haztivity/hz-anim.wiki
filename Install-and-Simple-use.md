@@ -82,3 +82,27 @@ or
 </button>
 <button class="target">Target</button>
 ```
+## Repeatable
+By default, the animation is repeatable and could be performed multiple times.
+
+For one time execution, set the `repeatable` option to false
+### Pug
+```pug
+    button(
+        data-hz-resource="HzAnim"
+        data-opt-hz-anim-repeatable="false"
+        data-opt-hz-anim-on="click"
+        data-opt-hz-anim-do={"rotateZ": "+=45deg"}
+    ) Do to me only once
+```
+or
+### HTML
+```html
+<button
+    data-hz-resource="HzAnim"
+    data-opt-hz-anim-repeatable="false"
+    data-opt-hz-anim-on="click"
+    data-opt-hz-anim-do='{"rotateZ":"+=45deg"}'
+>
+    Do to me only once
+</button>
